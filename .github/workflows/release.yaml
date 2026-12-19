@@ -8,6 +8,7 @@ on:
 
 jobs:
   create_release_for_tag:
+    if: github.repository_owner == 'ibexa'
     uses: ibexa/gh-workflows/.github/workflows/release_bundle.yml@main
     secrets:
       JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}
