@@ -23,6 +23,8 @@ If you discover a security issue, please see how to responsibly report such issu
 
 ## Copyright
 
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
 Copyright (C) 1999-2019 eZ Systems AS. All rights reserved.
 
 ## License
